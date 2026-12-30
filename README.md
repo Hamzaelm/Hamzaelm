@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm ELMOUHYADI HAMZA</h1>
-<h3 align="center">FULL STACK DEVELOPER (PHP,LARAVE,VUEJS,ANGULAR,REACTJS)</h3>
+<h3 align="center">FULL STACK DEVELOPER (PHP,LARAVE,Symfony,VUEJS,ANGULAR,REACTJS)</h3>
 
-- 🌱 I’m currently learning **Symfony,Spring**
-
-- 💬 Ask me about **PHP,LARAVEL,VUEJS,REACTJS,ANGULAR,REACT NATIVE,NODEJS,EXPRESSJS**
+- 💬 Ask me about **PHP,LARAVEL,Symfony,VUEJS,REACTJS,ANGULAR,REACT NATIVE,NODEJS,EXPRESSJS**
 
 - 📫 How to reach me **hamzaelmouhtadi@gmail.com**
 
